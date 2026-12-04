@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 112" role="img" aria-labelledby="title">
+  <title id="title">पृथाली निवेश</title>
+  <g stroke="#175b35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M91 22A43 43 0 1 0 99 79" fill="none" stroke-width="5"/>
+    <path d="M91 19c11-2 20 4 22 14-10 1-18-3-22-14Z" fill="#2d8746" stroke-width="1.5"/>
+    <rect x="29" y="61" width="12" height="20" rx="1" fill="#2d8746" stroke="none"/>
+    <rect x="47" y="47" width="12" height="34" rx="1" fill="#2d8746" stroke="none"/>
+    <rect x="65" y="32" width="12" height="49" rx="1" fill="#2d8746" stroke="none"/>
+    <path d="M20 82c13-8 22-12 32-8 8 3 13 9 23 7 8-2 15-9 23-16-2 18-16 31-35 33-17 2-32-5-43-16Z" fill="#175b35" stroke-width="1.5"/>
+    <path d="M26 83c19 3 33 4 51-2" fill="none" stroke="#fff8e9" stroke-width="2"/>
+  </g>
+  <path d="M126 21v72" stroke="#c69a47" stroke-width="1.5"/>
+  <text x="145" y="51" fill="#174c2e" font-family="Nirmala UI, Noto Sans Devanagari, sans-serif" font-size="39" font-weight="700">पृथाली</text>
+  <text x="145" y="96" fill="#174c2e" font-family="Nirmala UI, Noto Sans Devanagari, sans-serif" font-size="39" font-weight="700">निवेश</text>
+</svg>
